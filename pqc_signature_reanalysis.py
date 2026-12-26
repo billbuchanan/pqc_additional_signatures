@@ -3,8 +3,7 @@
 
 No timing experiments are run. The 'counter' units are uncalibrated; QPC is
 a plausible interpretation based on upstream source, not a verified fact
-about the original executable. Metadata are published sizes, not measurements.
-Requires Python 3.9+, standard library only.
+about the original executable. 
 
 Usage: python pqc_signature_reanalysis.py [pqc_signature_reanalysis.csv]
 """
