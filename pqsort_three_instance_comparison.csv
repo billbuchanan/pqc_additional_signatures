@@ -1,0 +1,31 @@
+method,operation,pqsort_displayed_million_cycles,pqsort_estimated_ms_3.4GHz,t3_large_ms,large_over_pqsort_estimate,match_note,t3_medium_published_ms,medium_over_pqsort_estimate,t3_2xlarge_ms,xlarge_over_pqsort_estimate
+ML-DSA-44,keypair,0.084,0.024705882352941178,0.646415,26.16441666666666,PQ-SORT category and signature length differ from FIPS metadata,0.172386,6.9775285714285715,0.219551,8.886588095238094
+ML-DSA-44,sign,0.251,0.0738235294117647,0.779103,10.553586454183266,PQ-SORT category and signature length differ from FIPS metadata,0.46732,6.3302310756972116,0.579649,7.851819123505976
+ML-DSA-44,verify,0.083,0.024411764705882355,0.150502,6.1651421686746986,PQ-SORT category and signature length differ from FIPS metadata,0.109215,4.473867469879518,0.125881,5.156571084337348
+MAYO-1,keypair,0.06,0.01764705882352941,0.679765,38.52001666666666,nominal parameter-set identifier; implementation/revision not verified,0.694,39.32666666666666,0.544104,30.83256
+MAYO-1,sign,0.158,0.04647058823529412,1.6053330000000001,34.54514050632912,nominal parameter-set identifier; implementation/revision not verified,1.739,37.42151898734178,1.4175719999999998,30.50471392405063
+MAYO-1,verify,0.074,0.02176470588235294,0.233667,10.736051351351353,nominal parameter-set identifier; implementation/revision not verified,0.31,14.243243243243244,0.24207499999999998,11.122364864864865
+MAYO-2,keypair,0.057,0.016764705882352942,0.6646,39.64280701754385,nominal parameter-set identifier; implementation/revision not verified,0.822,49.031578947368416,0.636653,37.97579298245614
+MAYO-2,sign,0.089,0.026176470588235294,0.630595,24.09014606741573,nominal parameter-set identifier; implementation/revision not verified,0.77,29.415730337078653,0.701984,26.817366292134835
+MAYO-2,verify,0.042,0.012352941176470589,0.095276,7.712819047619048,nominal parameter-set identifier; implementation/revision not verified,0.105,8.499999999999998,0.090741,7.3457
+OV-Is,keypair,4.048,1.1905882352941177,11.964143,10.048934337944663,nominal parameter-set identifier; implementation/revision not verified,77.872,65.40632411067193,16.27027,13.66574061264822
+OV-Is,sign,0.089,0.026176470588235294,0.25713600000000003,9.823173033707867,nominal parameter-set identifier; implementation/revision not verified,1.864,71.20898876404495,0.331199,12.65254606741573
+OV-Is,verify,0.044,0.012941176470588235,0.024117,1.8635863636363637,nominal parameter-set identifier; implementation/revision not verified,0.171,13.213636363636365,0.028189,2.178240909090909
+SNOVA_I_S_AES,keypair,0.151,0.04441176470588235,0.321341,7.235492715231787,nominal parameter-set identifier; implementation/revision not verified,1.771,39.87682119205298,0.402495,9.062801324503312
+SNOVA_I_S_AES,sign,0.412,0.12117647058823529,0.739527,6.102892718446603,nominal parameter-set identifier; implementation/revision not verified,5.0,41.262135922330096,0.918654,7.581125242718446
+SNOVA_I_S_AES,verify,0.08,0.023529411764705882,0.21143299999999998,8.9859025,nominal parameter-set identifier; implementation/revision not verified,1.358,57.715,0.272612,11.586010000000002
+QRUOV-1q127L3-aes,keypair,2.193,0.645,19.36129,30.017503875968988,nominal parameter-set identifier; implementation/revision not verified,119.8,185.73643410852713,19.679739,30.511223255813956
+QRUOV-1q127L3-aes,sign,0.56,0.1647058823529412,1.987417,12.066460357142855,nominal parameter-set identifier; implementation/revision not verified,13.46,81.72142857142856,1.947505,11.824137499999999
+QRUOV-1q127L3-aes,verify,0.3,0.08823529411764706,1.2721120000000001,14.417269333333333,nominal parameter-set identifier; implementation/revision not verified,7.694,87.19866666666665,1.186588,13.447997333333332
+mqom3_cat1_gf16_fast_ct,keypair,0.088,0.02588235294117647,0.511402,19.758713636363638,nominal parameter-set identifier; implementation/revision not verified,3.73,144.11363636363637,0.600757,23.21106590909091
+mqom3_cat1_gf16_fast_ct,sign,1.197,0.3520588235294118,2.86724,8.144207184628236,nominal parameter-set identifier; implementation/revision not verified,19.012,54.002339181286544,3.440639,9.772909440267334
+mqom3_cat1_gf16_fast_ct,verify,1.374,0.4041176470588236,2.597751,6.42820480349345,nominal parameter-set identifier; implementation/revision not verified,18.988,46.986317321688496,2.968473,7.34556637554585
+FAEST-EM-128F,keypair,0,,0.17269,,nominal parameter-set identifier; implementation/revision not verified,1.09,,0.202019,
+FAEST-EM-128F,sign,1.726,0.5076470588235295,12.421488,24.46874808806489,nominal parameter-set identifier; implementation/revision not verified,82.378,162.27415990730012,14.013952999999999,27.60570115874855
+FAEST-EM-128F,verify,1.045,0.30735294117647055,6.566739999999999,21.365469856459328,nominal parameter-set identifier; implementation/revision not verified,45.254,147.23789473684212,7.540201,24.53271138755981
+SQIsign-p324-3,keypair,34.251,10.073823529411765,21.985401000000003,2.1824286414995187,nominal parameter-set identifier; implementation/revision not verified,164.0,16.279816647689117,24.762294999999998,2.4580830632682256
+SQIsign-p324-3,sign,99.356,29.22235294117647,62.5625,2.1409124763476792,nominal parameter-set identifier; implementation/revision not verified,490.4,16.781673980433993,69.204545,2.368205775192238
+SQIsign-p324-3,verify,12.237,3.5991176470588235,8.720930000000001,2.42307444635123,nominal parameter-set identifier; implementation/revision not verified,69.422,19.288616490970007,9.306502,2.5857732123886574
+SDitH3-L1-gf2-short,keypair,0.086,0.02529411764705882,0.10284900000000001,4.066123255813954,"SDitH cat1_short: same reported sizes, exact revision not verified",0.717,28.346511627906978,0.119976,4.743237209302326
+SDitH3-L1-gf2-short,sign,10.938,3.217058823529412,44.323529,13.777655750594256,"SDitH cat1_short: same reported sizes, exact revision not verified",276.5,85.94807094532821,48.269841,15.004338946791004
+SDitH3-L1-gf2-short,verify,8.823,2.595,40.266667,15.517020038535643,"SDitH cat1_short: same reported sizes, exact revision not verified",276.2,106.43545279383429,44.617647,17.19369826589595
